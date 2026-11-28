@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Portofolio Zaidan Al Wafi, mahasiswa Computer Science BINUS University. Studi kasus PapiBengkel dan Klinik Kamboja Mataram.">
+  <meta name="theme-color" content="#f8f5ee">
+  <title>Zaidan Al Wafi — Portofolio</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/portfolio.js" defer></script>
+</head>
+<body id="atas">
+<a class="skip" href="#main">Lewati ke isi</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Zaidan Al Wafi, beranda"><img src="/assets/mark.svg" width="33" height="33" alt="">Zaidan Al Wafi</a>
+    <nav aria-label="Navigasi utama">
+      <a href="/#tentang">Tentang</a>
+      <a href="/#pendidikan">Pendidikan</a>
+      <a href="/#karya">Project</a>
+      <a href="/#pengalaman">Pengalaman</a>
+      <a href="/#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  <section class="shell hero" id="tentang" aria-labelledby="nama">
+    <div class="hero-identity">
+      <h1 id="nama">Zaidan <em>Al Wafi</em></h1>
+      <p class="hero-intro">Aku mahasiswa Computer Science di BINUS University. Di project-ku, aku merancang halaman web dan alur yang dilalui pengguna, dari mencari bengkel sampai membuat janji ke klinik.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#karya">Lihat Project <svg class="icon" width="16" height="16" aria-hidden="true"><use href="/assets/icons.svg#arrow-down"/></svg></a>
+      </div>
+      <a class="affiliation" href="#pendidikan">
+        <svg class="icon" width="23" height="23" aria-hidden="true"><use href="/assets/icons.svg#academic"/></svg>
+        <span>BINUS University</span>
+      </a>
+    </div>
+    <figure class="portrait">
+      <div class="portrait-media">
+        <span class="portrait-monogram" aria-hidden="true">ZA</span>
+        <img id="foto-profil" width="360" height="450" alt="Foto profil Zaidan Al Wafi" hidden>
+      </div>
+      <figcaption class="portrait-caption">
+        <span>Foto profil</span>
+        <label class="photo-picker" hidden>
+          <span>Coba foto</span>
+          <input type="file" accept="image/jpeg,image/png,image/webp">
+        </label>
+      </figcaption>
+      <p class="photo-feedback" role="status"></p>
+    </figure>
+  </section>
+
+  <section class="shell academic" id="pendidikan" aria-labelledby="judul-pendidikan">
+    <h2 id="judul-pendidikan">Pendidikan</h2>
+    <dl class="academic-facts">
+      <div><dt>Kampus</dt><dd>BINUS University</dd></div>
+      <div><dt>Program studi</dt><dd>Computer Science</dd></div>
+    </dl>
+  </section>
+
+  <section class="shell work-section" id="karya" aria-labelledby="judul-karya">
+    <div class="section-heading">
+      <h2 id="judul-karya">Project dan Skills</h2>
+      <div class="work-tabs" role="tablist" aria-label="Project dan Skills" hidden>
+        <button type="button" role="tab" id="tab-project" aria-controls="panel-project">Project</button>
+        <button type="button" role="tab" id="tab-skill" aria-controls="skill">Skills</button>
+      </div>
+    </div>
+    <div id="panel-project">
+      <div class="project-filter" role="group" aria-label="Filter project" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Semua</button>
+        <button type="button" data-filter="web" aria-pressed="false">Website</button>
+        <button type="button" data-filter="media" aria-pressed="false">Media AI</button>
+      </div>
+      <div class="projects">
+      <article class="project" data-project-kind="web">
+        <div class="project-media">
+          <a class="project-preview" href="/assets/papibengkel-beranda.png" aria-labelledby="preview-label-papibengkel project-title-papibengkel" data-project-preview>
+            <img src="/assets/papibengkel-beranda.png" width="1912" height="947" loading="lazy" decoding="async" alt="Beranda PapiBengkel dengan pencarian bengkel motor dan akses booking servis demo">
+            <span class="preview-action" id="preview-label-papibengkel">Demo</span>
+          </a>
+        </div>
+        <div class="project-text">
+          <p class="project-category">Direktori bengkel</p>
+          <h3 id="project-title-papibengkel">PapiBengkel</h3>
+          <p>Cari bengkel motor dan coba jadwalkan servis.</p>
+          <div class="project-meta">
+            <span>Marketing Lead · Proyek tim</span>
+            <a class="project-link read-label" href="/karya/papibengkel/" aria-label="Studi kasus PapiBengkel">Studi kasus <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-project-kind="web">
+        <div class="project-media">
+          <a class="project-preview" href="/assets/klinik-kamboja-beranda.png" aria-labelledby="preview-label-klinik-kamboja project-title-klinik-kamboja" data-project-preview>
+            <img src="/assets/klinik-kamboja-beranda.png" width="1912" height="915" loading="lazy" decoding="async" alt="Beranda Klinik Kamboja Mataram dengan informasi fisioterapi dan tombol Buat Janji">
+            <span class="preview-action" id="preview-label-klinik-kamboja">Demo</span>
+          </a>
+        </div>
+        <div class="project-text">
+          <p class="project-category">Website klinik</p>
+          <h3 id="project-title-klinik-kamboja">Klinik Kamboja Mataram</h3>
+          <p>Cek layanan fisioterapi dan coba buat janji kunjungan.</p>
+          <div class="project-meta">
+            <span>Perancangan web dan alur</span>
+            <a class="project-link read-label" href="/karya/klinik-kamboja/" aria-label="Studi kasus Klinik Kamboja Mataram">Studi kasus <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-project-kind="media">
+        <div class="concept-cover concept-cover--music" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="project-text">
+          <p class="project-category">Musik generatif</p>
+          <h3>Ruang Nada</h3>
+          <p>Rancang lagu dari ide, genre, dan suasana.</p>
+          <div class="project-meta">
+            <span>Konsep produksi musik</span>
+            <a class="project-link read-label" href="/karya/ruang-nada/">Coba susun brief <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-project-kind="media">
+        <div class="concept-cover concept-cover--shorts" aria-hidden="true"><span>00:00</span><span>00:03</span><span>00:18</span></div>
+        <div class="project-text">
+          <p class="project-category">Otomasi konten</p>
+          <h3>Alur Shorts</h3>
+          <p>Ubah satu ide jadi arahan video Shorts dengan urutan adegan dan caption.</p>
+          <div class="project-meta">
+            <span>Konsep workflow</span>
+            <a class="project-link read-label" href="/karya/alur-shorts/">Coba susun storyboard <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      <article class="project" data-project-kind="web">
+        <div class="concept-cover concept-cover--cafe" aria-hidden="true"><span>Kopi.<br>Seduh.<br>Singgah.</span></div>
+        <div class="project-text">
+          <p class="project-category">Website kafe fiktif</p>
+          <h3>Sela Seduh</h3>
+          <p>Pilih minuman dari menu interaktif yang menampilkan rasa dan racikan.</p>
+          <div class="project-meta">
+            <span>Demo interaktif · Malang</span>
+            <a class="project-link read-label" href="/karya/sela-seduh/">Buka menu demo <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+      </div>
+    </div>
+    <div class="skills-panel" id="skill">
+      <h3>Skills</h3>
+      <div class="skill-categories">
+        <section class="skill-category" aria-labelledby="skill-group-1">
+          <h4 id="skill-group-1">Pembuatan website</h4>
+          <ul class="skill-list">
+            <li>HTML</li>
+            <li>CSS responsif</li>
+            <li>JavaScript DOM</li>
+            <li>Validasi form</li>
+            <li>REST API</li>
+            <li>JSON</li>
+          </ul>
+        </section>
+        <section class="skill-category" aria-labelledby="skill-group-2">
+          <h4 id="skill-group-2">Pemrograman dan tools</h4>
+          <ul class="skill-list">
+            <li>Python</li>
+            <li>Java</li>
+            <li>SQL dasar</li>
+            <li>Git dan GitHub</li>
+            <li>Debugging dan pengujian dasar</li>
+            <li>Figma</li>
+          </ul>
+        </section>
+        <section class="skill-category" aria-labelledby="skill-group-3">
+          <h4 id="skill-group-3">Penggunaan AI</h4>
+          <ul class="skill-list">
+            <li>Prompting</li>
+            <li>Iterasi dan evaluasi output AI</li>
+            <li>Penyusunan brief musik generatif</li>
+            <li>Perancangan alur konten dengan AI</li>
+          </ul>
+        </section>
+        <section class="skill-category" aria-labelledby="skill-group-4">
+          <h4 id="skill-group-4">Komunikasi dan kerja tim</h4>
+          <ul class="skill-list">
+            <li>Komunikasi ide</li>
+            <li>Kolaborasi tim</li>
+            <li>Presentasi project</li>
+            <li>Diskusi kebutuhan pengguna</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell profile-section experience" id="pengalaman" aria-labelledby="judul-pengalaman">
+    <h2 id="judul-pengalaman">Kerja tim dan kuliah</h2>
+    <div>
+      <article class="experience-item"><p class="label">Proyek tim BINUS</p><h3>Marketing Lead · PapiBengkel</h3><p>Ikut menyusun konsep layanan dan menata alur pencarian bengkel, pesanan, dan bantuan.</p><a class="inline-link" href="/karya/papibengkel/">Lihat PapiBengkel</a></article>
+      <article class="experience-item"><p class="label">Tugas perancangan sistem</p><h3>Rancangan website fisioterapi</h3><p>Aku memetakan alur pasien, admin, dan terapis. Hasil tugasnya mencakup rancangan UI/UX, activity diagram, sequence diagram, class diagram, dan rancangan basis data.</p></article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer" id="kontak">
+  <div class="shell footer-inner">
+    <h2>Kontak</h2>
+    <nav class="footer-contact" aria-label="Kontak">
+      <a href="mailto:zaidan.alwafi27@gmail.com"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#gmail"/></svg>Gmail</a>
+      <a href="https://id.linkedin.com/in/zaidan-alwafi-381175326"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#linkedin"/></svg>LinkedIn</a>
+      <a href="https://github.com/ZaidanAlwafi"><svg class="icon" width="20" height="20" aria-hidden="true"><use href="/assets/icons.svg#github"/></svg>GitHub</a>
+    </nav>
+    <a href="#atas">Kembali ke atas</a>
+  </div>
+</footer>
+<dialog class="preview-dialog" aria-labelledby="preview-title">
+  <div class="preview-header">
+    <h2 id="preview-title"></h2>
+    <form method="dialog"><button type="submit" autofocus>Tutup</button></form>
+  </div>
+  <img class="preview-image" width="1912" height="947" alt="">
+</dialog>
+</body>
+</html>

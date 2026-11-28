@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#f8f5ee">
+  <title>Sela Seduh · Zaidan Al Wafi</title>
+  <link rel="icon" href="/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="stylesheet" href="/assets/project-demos.css">
+  <script src="/assets/project-demos.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke isi</a>
+<header class="site-header">
+  <div class="shell header-inner">
+    <a class="brand" href="/" aria-label="Zaidan Al Wafi, beranda"><img src="/assets/mark.svg" width="33" height="33" alt="">Zaidan Al Wafi</a>
+    <nav aria-label="Navigasi utama"><a href="/#karya" aria-current="true">Project</a><a href="/#kontak">Kontak</a></nav>
+  </div>
+</header>
+<main id="main" class="shell demo-page" tabindex="-1">
+  <header class="demo-intro">
+    <a class="inline-link" href="/#karya">Semua Project</a>
+    <p class="label">Demo website kafe fiktif · Malang</p>
+    <h1>Sela Seduh</h1>
+    <p class="hero-intro">Menu minuman interaktif yang berubah mengikuti pilihanmu.</p>
+    <p class="demo-description">Pilih kopi atau cokelat, bandingkan rasa dan harga contoh, lalu susun pesanan simulasi.</p>
+  </header>
+<section class="tasting" aria-labelledby="menu-title" data-tasting>
+  <div class="tasting-toolbar">
+    <h2 id="menu-title">Pilih minuman</h2>
+    <div class="tasting-tabs" role="group" aria-label="Minuman" hidden>
+      <button type="button" data-drink="cold-brew" aria-pressed="true">Cold Brew</button>
+      <button type="button" data-drink="kopi-susu" aria-pressed="false">Kopi Susu</button>
+      <button type="button" data-drink="cokelat" aria-pressed="false">Cokelat</button>
+    </div>
+  </div>
+  <div class="tasting-stage" data-drink-theme="cold-brew">
+    <div class="brew-art" aria-hidden="true"><div class="brew-cup"></div></div>
+    <div class="tasting-details">
+      <div class="drink" id="cold-brew">
+        <p class="drink-note">Kopi hitam · Dingin</p><h3>Cold Brew</h3>
+        <p>Kopi seduh dingin dengan aroma jeruk dan akhir rasa kakao.</p>
+        <dl><div><dt>Rasa</dt><dd>Jeruk dan kakao</dd></div><div><dt>Karakter</dt><dd>Ringan dan segar</dd></div></dl>
+        <p class="drink-price">Rp25.000</p>
+      </div>
+      <div class="drink" id="kopi-susu">
+        <p class="drink-note">Kopi susu · Dingin</p><h3>Kopi Susu Aren</h3>
+        <p>Espresso, susu, dan gula aren dengan rasa karamel yang lembut.</p>
+        <dl><div><dt>Rasa</dt><dd>Karamel dan susu</dd></div><div><dt>Karakter</dt><dd>Lembut dan manis</dd></div></dl>
+        <p class="drink-price">Rp28.000</p>
+      </div>
+      <div class="drink" id="cokelat">
+        <p class="drink-note">Nonkopi · Dingin</p><h3>Cokelat Laut</h3>
+        <p>Cokelat susu dengan sedikit garam laut untuk menyeimbangkan manisnya.</p>
+        <dl><div><dt>Rasa</dt><dd>Kakao dan garam laut</dd></div><div><dt>Karakter</dt><dd>Pekat dan creamy</dd></div></dl>
+        <p class="drink-price">Rp27.000</p>
+      </div>
+      <form class="order-form" hidden>
+        <button type="submit" class="button primary">Tambahkan ke pesanan</button>
+      </form>
+    </div>
+  </div>
+  <section class="order" aria-labelledby="order-title" hidden>
+    <div><h3 id="order-title">Pesanan simulasi</h3><p class="order-status" role="status">Belum ada minuman dipilih.</p></div>
+    <ul class="order-items"></ul>
+    <button type="button" class="button secondary order-clear" hidden>Kosongkan pesanan</button>
+  </section>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-inner">
+    <nav class="footer-contact" aria-label="Kontak">
+      <a href="mailto:zaidan.alwafi27@gmail.com">Gmail</a>
+      <a href="https://id.linkedin.com/in/zaidan-alwafi-381175326">LinkedIn</a>
+      <a href="https://github.com/ZaidanAlwafi">GitHub</a>
+    </nav>
+    <a href="/#karya">Semua Project</a>
+  </div>
+</footer>
+</body>
+</html>
